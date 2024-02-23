@@ -7,11 +7,11 @@
 
 * Для MacOS: brew install act
 
-* Для Ubuntu Linux sudo snap install act
+* Для Ubuntu: Linux sudo snap install act
 
-* Для Arch Linux sudo pacman -Syu act
+* Для Arch Linux: sudo pacman -Syu act
 
-* Для Windows choco install apt
+* Для Windows: choco install apt
 
 # Описание использования
 Act использует Docker для локального запуска ваших GitHub Actions. Это позволяет вам запускать рабочие процессы на любом компьютере, на котором установлен Docker. Существует два способа запуска рабочих процессов с помощью act:
