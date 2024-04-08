@@ -7,7 +7,7 @@
 
 * Для MacOS: brew install act
 
-* Для Ubuntu: Linux sudo snap install act
+* Для Ubuntu: Воспользуйтесь инструкцией из официального репозитория: https://github.com/nektos/act
 
 * Для Arch Linux: sudo pacman -Syu act
 
